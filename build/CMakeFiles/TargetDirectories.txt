@@ -1,0 +1,3 @@
+/home/iliager/CLionProjects/GameProject/build/CMakeFiles/game.dir
+/home/iliager/CLionProjects/GameProject/build/CMakeFiles/edit_cache.dir
+/home/iliager/CLionProjects/GameProject/build/CMakeFiles/rebuild_cache.dir
